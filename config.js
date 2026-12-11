@@ -16,10 +16,10 @@
  */
 window.FORM_CONFIG = {
   // LINE Developers の LIFF ID（手順書の「4. LIFF」で表示されたものに置き換える）
-  LIFF_ID: "0000000000-xxxxxxxx",
+  LIFF_ID: "2013135944-szV1J5mH",
 
   // Google Apps Script の「ウェブアプリのURL」（手順書の「3. Apps Script」で表示されたものに置き換える）
-  API_URL: "https://script.google.com/macros/s/xxxxxxxxxxxxxxxx/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbyGG-zWxGWTAE9G8KgDk6G7RXQxN7lsdLe4Gv07ePvoSfGwRz4cIGJDzjGBF96qxHVA4A/exec",
 
   // 送信したあと、お客様からトークに自動で送られる一言（これを合図に受付完了メッセージを返します）
   // ※ Apps Script 側の SUBMIT_KEYWORD と同じ文にしてください
