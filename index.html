@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>無料画像金運鑑定｜瑞龍庵</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="head">
+    <div class="crest" aria-hidden="true">龍</div>
+    <p class="shop"><span id="shop-name">瑞龍庵</span>　鑑定師 <span id="reader-name">瑞祥</span></p>
+    <h1 id="page-title">無料画像金運鑑定</h1>
+    <div class="rule" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section id="loading" class="panel center">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>読み込んでいます…</p>
+    </section>
+
+    <section id="fatal" class="panel center" hidden>
+      <p id="fatal-text">ページを開けませんでした。</p>
+      <p class="small">お手数ですが、LINEのトーク画面にあるカードの「無料鑑定を受ける」から、もう一度開いてください。</p>
+    </section>
+
+    <form id="form" class="panel" novalidate hidden>
+      <p id="lead" class="lead"></p>
+      <p class="small mark-note"><span class="req">必須</span> の項目は、必ずお答えください。</p>
+      <div id="fields"></div>
+
+      <div class="privacy small">
+        お預かりしたお写真とご回答は、鑑定のためだけに使い、外部に公開することはございません。
+      </div>
+
+      <p id="form-error" class="form-error" role="alert" hidden></p>
+      <button type="submit" id="submit" class="submit">送信する</button>
+    </form>
+
+    <section id="done" class="panel center" hidden>
+      <div class="done-mark" aria-hidden="true">謹</div>
+      <h2>お申し込みを承りました</h2>
+      <p id="done-text">鑑定書がまとまりましたら、LINEにお届けいたします。<br>どうぞ安心してお待ちくださいませ。</p>
+      <p class="sign">── <span class="reader-name">瑞祥</span></p>
+      <button type="button" id="close" class="submit">LINEに戻る</button>
+    </section>
+  </main>
+
+  <div id="sending" class="overlay" hidden>
+    <div class="overlay-box">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>送信しています…<br><span class="small">画面を閉じずにお待ちください</span></p>
+    </div>
+  </div>
+
+  <script src="https://static.line-scdn.net/liff/edge/2/sdk.js" charset="utf-8"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
